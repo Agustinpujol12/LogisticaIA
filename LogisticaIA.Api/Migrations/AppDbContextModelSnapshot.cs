@@ -28,6 +28,15 @@ namespace LogisticaIA.Api.Migrations
                         .ValueGeneratedOnAdd()
                         .HasColumnType("uuid");
 
+                    b.Property<string>("DescripcionPaquete")
+                        .HasColumnType("text");
+
+                    b.Property<string>("DestinatarioNombre")
+                        .HasColumnType("text");
+
+                    b.Property<string>("DestinatarioTelefono")
+                        .HasColumnType("text");
+
                     b.Property<string>("Destino")
                         .IsRequired()
                         .HasMaxLength(250)
@@ -39,10 +48,13 @@ namespace LogisticaIA.Api.Migrations
                     b.Property<DateTime>("FechaCreacion")
                         .HasColumnType("timestamp with time zone");
 
-                    b.Property<string>("HorarioLimite")
+                    b.Property<string>("HorarioEntrega")
                         .HasColumnType("text");
 
-                    b.Property<decimal>("MontoCobro")
+                    b.Property<string>("HorarioRetiro")
+                        .HasColumnType("text");
+
+                    b.Property<decimal?>("MontoCobro")
                         .HasPrecision(18, 2)
                         .HasColumnType("numeric(18,2)");
 
@@ -53,6 +65,15 @@ namespace LogisticaIA.Api.Migrations
                         .IsRequired()
                         .HasMaxLength(250)
                         .HasColumnType("character varying(250)");
+
+                    b.Property<int>("QuienPaga")
+                        .HasColumnType("integer");
+
+                    b.Property<string>("RemitenteNombre")
+                        .HasColumnType("text");
+
+                    b.Property<string>("RemitenteTelefono")
+                        .HasColumnType("text");
 
                     b.Property<string>("TextoOriginal")
                         .IsRequired()
