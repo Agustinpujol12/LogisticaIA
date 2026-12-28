@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="LogisticaIA.Api/LogisticaIA.Api.csproj" />
+  <Project Path="LogisticaIA.Tests/LogisticaIA.Tests.csproj" />
 </Solution>
